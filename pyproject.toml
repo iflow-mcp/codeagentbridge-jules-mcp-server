@@ -1,8 +1,8 @@
 [project]
-name = "jules-mcp"
+name = "iflow-mcp_codeagentbridge-jules-mcp"
 version = "0.1.6"
 description = "Google Jules MCP server"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
     "fastmcp>=2.12.4",
     "jules-agent-sdk>=0.1.1",
@@ -13,6 +13,10 @@ authors = [{ name = "Yurii Serhiichuk", email = "savik@gmail.com" }]
 keywords = ["jules", "mcp", "google"]
 license = "Apache-2.0"
 license-files = ["LICENSE"]
+
+[project.scripts]
+jules-mcp = "jules_mcp:start_mcp"
+
 [project.urls]
 homepage = "https://github.com/CodeAgentBridge/jules-mcp-server"
 source = "https://github.com/CodeAgentBridge/jules-mcp-server.git"
@@ -33,7 +37,7 @@ dev = [
 ]
 
 [tool.mypy]
-python_version = "3.13"
+python_version = "3.11"
 exclude = "tests"
 namespace_packages = true
 explicit_package_bases = true
